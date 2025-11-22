@@ -1,0 +1,37 @@
+Selection Sort, siyahıdakı elementləri sıralamaq üçün ən kiçik elementi seçmək və onu doğru mövqeyinə qoymaq prinsipinə əsaslanır.
+
+Tutalım ki, sıralanmamış bir siyahımız var: [7, 3, 5, 2] şəklindədi
+
+1. Dövr 1 (1-ci mövqe üçün)
+
+Skan Et: Sıralanmamış hissədə (bütün siyahı: [7, 3, 5, 2]) ən kiçik elementi tapın.
+
+Seçim: Ən kiçik element 2-dir.
+
+Dəyişmə: 2-ni ilk mövqedəki elementlə (7 ilə) yerini dəyişdirin.
+
+Nəticə: [2, 3, 5, 7]. İndi 2 sıralanmışdır.
+
+2. Dövr 2 (2-ci mövqe üçün)
+
+Skan Et: Sıralanmamış hissədə ([3, 5, 7]) ən kiçik elementi tapın.
+
+Seçim: Ən kiçik element 3-dür.
+
+Dəyişmə: 3-ü ikinci mövqedəki elementlə (3 ilə) yerini dəyişdirin. (Dəyişiklik olmur).
+
+Nəticə: [2, 3, 5, 7]. İndi 2 və 3 sıralanmışdır.
+
+3. Dövr 3 (3-cü mövqe üçün)
+
+Skan Et: Sıralanmamış hissədə ([5, 7]) ən kiçik elementi tapın.
+
+Seçim: Ən kiçik element 5-dir.
+
+Dəyişmə: 5-i üçüncü mövqedəki elementlə (5 ilə) yerini dəyişdirin. (Dəyişiklik olmur).
+
+Nəticə: [2, 3, 5, 7].
+
+Son Nəticə:
+
+Alqoritm bu addımları təkrarlayaraq siyahının tam sıralanmasına nail olur.
